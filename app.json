@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "GROW UP",
+    "slug": "grow-up-life-organizer",
+    "scheme": "growup",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#16A36A",
+          "defaultChannel": "general"
+        }
+      ],
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.growup.lifeorganizer",
+      "permissions": [
+        "NOTIFICATIONS",
+        "VIBRATE"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.growup.lifeorganizer",
+      "supportsTablet": true
+    }
+  }
+}
