@@ -7,6 +7,7 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
     "plugins": [
       [
         "expo-notifications",
@@ -22,7 +23,11 @@
       "permissions": [
         "NOTIFICATIONS",
         "VIBRATE"
-      ]
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#000000"
+      }
     },
     "ios": {
       "bundleIdentifier": "com.growup.lifeorganizer",
@@ -34,4 +39,4 @@
       }
     }
   }
-} 
+}
