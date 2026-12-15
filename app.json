@@ -2,6 +2,7 @@
   "expo": {
     "name": "GROW UP",
     "slug": "grow-up-life-organizer",
+    "owner": "el_lol_777",
     "scheme": "growup",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -26,6 +27,11 @@
     "ios": {
       "bundleIdentifier": "com.growup.lifeorganizer",
       "supportsTablet": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3580082e-26da-47a7-970d-cbd0ea3dd67e"
+      }
     }
   }
-}
+} 
